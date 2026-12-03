@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inbox One – Privacy policy</title>
+<meta name="description" content="How Inbox One, the Android email app for Outlook.com, Hotmail, Live and MSN, handles your Microsoft account, your mail, ads and analytics, and how to delete your data.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><img src="icon.png" alt=""><a href="index.html">Inbox One</a></header>
+  <h1>Privacy policy</h1>
+  <p>Effective 2 December 2026. This policy covers the Inbox One app for Android, published by Sage Lab ("we"). Inbox One is not affiliated with or endorsed by Microsoft.</p>
+
+  <div class="card">
+    <h2>In short</h2>
+    <ul>
+      <li>You sign in on Microsoft's own page. <strong>We never see your password.</strong></li>
+      <li>Your mail travels <strong>only between your phone and Microsoft</strong>. We have no server and cannot read your mail.</li>
+      <li>The app shows ads from Google AdMob and uses Firebase to count app usage and crashes. <strong>No mail content or email addresses</strong> are ever sent to them by the app.</li>
+      <li>Signing out of an account or uninstalling the app deletes what the app stored on your phone.</li>
+    </ul>
+  </div>
+
+  <h2>Your Microsoft account and mail</h2>
+  <p>Inbox One uses the Microsoft Authentication Library (MSAL) to sign you in on Microsoft's page and the Microsoft Graph service to work with your mail. With your permission it asks Microsoft for access to: your basic profile (<code>User.Read</code>), reading and managing your mail (<code>Mail.ReadWrite</code>), sending mail as you (<code>Mail.Send</code>) and staying signed in (<code>offline_access</code>). The app uses this access only to show, send, move, delete and search your mail when you ask it to, and to check for new mail in the background if you allow alerts.</p>
+  <p>Sign-in keys (tokens) are kept by MSAL in your phone's protected storage. All traffic to Microsoft is encrypted (HTTPS). Microsoft's handling of your account is covered by the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>.</p>
+
+  <h2>What is stored on your phone</h2>
+  <p>To work offline and open quickly, the app keeps on your phone: recent message lists and the messages you opened, drafts, attachments you opened, names and addresses of people you exchanged mail with (for suggestions while writing), your folder list and your settings. Your mail data and sign-in keys are excluded from Android backups; your app settings (such as theme, signature and recent searches) may be included in your phone's own Google backup. Nothing here goes to us.</p>
+
+  <h2>Ads (Google AdMob)</h2>
+  <p>Inbox One is free and shows ads from Google AdMob: banners, native ads in lists, and occasional full-screen ads at natural breaks. There are no ads while you write. Google may collect your device's advertising ID, approximate location from your IP address, device information and how you interact with ads, to show and measure ads and prevent fraud. In the European Economic Area, the UK and Switzerland, the app asks for your consent through Google's consent tool (UMP) before ads are requested; you can change your choice at any time in <strong>Settings → Privacy &amp; ad choices</strong>. You can also reset or delete your advertising ID in your phone's Google settings. Learn more in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>.</p>
+
+  <h2>Usage and crash reports (Firebase)</h2>
+  <p>Inbox One uses Google Firebase Analytics and Crashlytics to understand which features are used (for example "message opened" or "message sent", without content) and to fix crashes. These services receive app interaction events, crash logs, device and app information and an app installation identifier. We never include mail content, subjects or email addresses in these reports.</p>
+
+  <h2>Notifications</h2>
+  <p>If you allow notifications, the app checks Microsoft for new mail in the background at the interval you choose and shows the sender and subject on your phone. You can turn alerts off per account in Settings or in your phone's settings.</p>
+
+  <h2>Sharing</h2>
+  <p>We do not sell your data. Apart from Microsoft (your mail), Google AdMob (ads) and Google Firebase (usage and crash reports) as described above, the app shares nothing with anyone.</p>
+
+  <h2 id="deletion">Deleting your data</h2>
+  <ul>
+    <li><strong>One account:</strong> tap your picture → Sign out on that account. Its messages, drafts, downloaded attachments and contacts are deleted from your phone.</li>
+    <li><strong>Everything:</strong> uninstall the app, or clear its storage in your phone's settings.</li>
+    <li><strong>Microsoft access:</strong> to withdraw the app's access on Microsoft's side, visit <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a>.</li>
+    <li><strong>Ads and analytics data:</strong> reset your advertising ID in your phone's Google settings; for Firebase data linked to your installation, write to us and we will ask Google to delete it.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>Inbox One is meant for adults and is not directed at children under 13.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, we will update this page and its effective date. Important changes will also be shown in the app.</p>
+
+  <h2>Contact</h2>
+  <p>Sage Lab — <a href="mailto:support@sagelab.in">support@sagelab.in</a></p>
+
+  <footer>
+    <nav><a href="index.html">Support</a><a href="mailto:support@sagelab.in">Contact</a></nav>
+    <p>© 2026 Sage Lab. Outlook, Hotmail and Microsoft are trademarks of the Microsoft group of companies.</p>
+  </footer>
+</main>
+</body>
+</html>
